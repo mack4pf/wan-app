@@ -1,0 +1,19 @@
+@import "tailwindcss";
+/* src/app/globals.css */
+/* src/app/globals.css */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+      --background-color: #ffffff;
+      --text-color: #333333;
+      /* other light theme colors */
+    }
+
+    /* dark theme */
+    [data-theme="dark"] {
+      --background-color: #333333;
+      --text-color: #ffffff;
+      /* other dark theme colors */
+    }
